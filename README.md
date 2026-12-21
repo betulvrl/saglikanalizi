@@ -34,6 +34,4 @@ Boylamsal sağlık verilerinin keşifsel veri analizi, rapor ve kodları
 | `Saglik_Verileri_R_Analizi.pdf` | Analizlerin tamamını anlatan rapor |
 | `analiz.ipynb` | Python ile yaptığım analizler |
 
-## Not
 
-Veri kişisel sağlık bilgisi içerdiği için bu repoda paylaşılmadı, bu yüzden kodlar bu haliyle çalıştırılamaz. Sonuçlar ve grafikler raporda ve notebook çıktılarında görülebilir.
